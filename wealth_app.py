@@ -26,7 +26,7 @@ st.markdown("""
 </style>
 """, unsafe_allow_html=True)
 
-APP_PIN = "1234"
+APP_PIN = "6631"
 query_params = st.query_params
 
 if "authenticated" not in st.session_state:
