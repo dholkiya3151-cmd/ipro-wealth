@@ -351,7 +351,7 @@ with tab4:
     st.subheader("🔍 કોઈપણ શેરનું પૂરેપૂરું ચેકઅપ (NSE / BSE)")
     search_sym = st.text_input("કંપનીનું નામ કે સિમ્બોલ લખો (દા.ત. CUPID, BSE, SUZLON):")
     if search_sym:
-    with st.spinner(f"{search_sym.upper()} નો પૂરો ડેટા ચેક થઈ રહ્યો છે..."):
+        with st.spinner(f"{search_sym.upper()} નો પૂરો ડેટા ચેક થઈ રહ્યો છે..."):
             detail = analyze_stock(search_sym)
             if not detail:
                 st.error("❌ આ શેરનો ડેટા મળ્યો નથી. સાચો NSE/BSE સિમ્બોલ લખો.")
