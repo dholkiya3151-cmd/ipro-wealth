@@ -177,7 +177,7 @@ def analyze_stock(symbol_input, buy_price=None):
         }
     except Exception:
         return None
-      SCANNER_STOCKS = [
+SCANNER_STOCKS = [
     "NHPC", "SJVN", "IRFC", "SUZLON", "RPOWER", "YESBANK", "IDFCFIRSTB", "UCOBANK", "MAHABANK", "NBCC",
     "BEL", "HAL", "TRENT", "DIXON", "POLYCAB", "PERSISTENT", "COFORGE", "KPITTECH", "TATAPOWER", "CDSL",
     "ANGELONE", "MCX", "BSE", "IREDA", "HUDCO", "RVNL", "MAZDOCK", "COCHINSHIP", "SOLARINDS", "TIINDIA",
